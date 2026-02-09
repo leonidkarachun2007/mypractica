@@ -1,23 +1,25 @@
-import logo from './logo.svg';
+
 import './App.css';
+
+// import { Groupfilm, Film } from './components/Film/Film';
+
+// import { Groupaboutme, Aboutme } from './components/Aboutme/Aboutme';
+
+// import { Groupclock, Clock } from './components/Clock/Clock';
+
+// import { Grouppet, Pet } from './components/Pet/Pet';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {/* <Groupfilm/> */}
+
+      {/* <Groupaboutme/> */}
+
+      {/* <Grouppet/> */}
+
+      {/* <Groupclock/> */}
+
     </div>
   );
 }

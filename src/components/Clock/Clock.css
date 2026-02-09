@@ -1,0 +1,14 @@
+
+.clock-card {
+  width: 400px;
+  padding: 20px;
+  border: 1px solid #000;
+  border-radius: 10px;
+  background-color: #ff7777;
+  text-align: center;
+}
+
+.clock-card p {
+  font-size: 32px;
+  font-weight: bold;
+}

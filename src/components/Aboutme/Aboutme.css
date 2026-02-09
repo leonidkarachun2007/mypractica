@@ -1,0 +1,27 @@
+#main
+{
+    width: 400px;
+    text-align: center;
+    background-color: midnightblue;
+    color: white;
+    border-radius: 10px;
+    margin-top: 33px;
+    height: 580px;
+    
+}
+
+
+#main a {
+    background-color: white;
+    width: 44px;
+    padding: 10px;
+    border-radius: 33px;
+    text-decoration: none;
+    color: black;
+    font-weight: 800;
+}
+
+#main img {
+    margin-top: 30px;
+    width: 200px;
+}
